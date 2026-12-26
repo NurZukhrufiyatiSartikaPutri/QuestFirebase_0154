@@ -17,5 +17,9 @@ object PenyediaViewModel {
         initializer {
             HomeViewModel(aplikasiDataSiswa().container.repositorySiswa)
         }
+
+        initializer {
+            EntryViewModel(aplikasiDataSiswa().container.repositorySiswa)
+        }
     }
 }
